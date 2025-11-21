@@ -1,0 +1,5 @@
+{
+  "name": "Movies and More",
+  "description": "A comprehensive movie database listing over 1000 titles with details, featuring an integrated ad-supported viewing experience.",
+  "requestFramePermissions": []
+}
